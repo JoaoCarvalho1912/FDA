@@ -1,0 +1,5 @@
+km = float(input("Quantos km foram rodados? : "))
+dias = int(input("Quantos dias foi alugado o carro? :"))
+calcpreco = float(60*dias + 0.15*km )
+calcprecofixed = round(calcpreco, 2)
+print("O preço total é de: ", calcprecofixed, "reais")

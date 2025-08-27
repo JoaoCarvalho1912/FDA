@@ -1,0 +1,6 @@
+dias = int(input("Digite o número de dias: "))
+horas = int(input("Digite o número de horas: "))
+minutos = int(input("Digite o número de minutos: "))
+segundos = int(input("Digite o número de segundos: "))
+calcsegundos = int(dias*86400 + horas*3600 + minutos*60 + segundos)
+print("Tempo total: ", calcsegundos, "seg")
