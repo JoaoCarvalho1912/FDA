@@ -7,4 +7,4 @@ idade = ano_atual - ano_obtido
 if idade<3:
     print("O carro é novo, pois tem menos de 3 anos")
 else:
-    print("O carro é velho, pois tem 3 anos ou mais")
+    print("O carro é velho, pois te 3 anos ou mais")
